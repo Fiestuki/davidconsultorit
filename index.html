@@ -221,6 +221,17 @@
             border-color: var(--error);
         }
 
+
+        /* Redes Sociales */
+        .social-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 40px; }
+        .social-card { display: flex; flex-direction: column; gap: 12px; }
+        .social-card .social-head { display: flex; align-items: center; gap: 12px; }
+        .social-card .social-head i { font-size: 1.8rem; color: var(--accent); }
+        .social-card h3 { font-size: 1.15rem; }
+        .social-card .handle { color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; }
+        .social-card p { color: var(--text-secondary); font-size: 0.95rem; flex: 1; }
+        .social-card .btn { text-align: center; }
+
         /* Footer */
         footer { background: #0b1120; padding: 40px 0; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 50px; }
         .social-links { margin: 20px 0; }
@@ -262,6 +273,7 @@
                 <li><a href="#stack">Stack Tech</a></li>
                 <li><a href="#experience">Experiencia</a></li>
                 <li><a href="#education">Formación</a></li>
+                <li><a href="#redes">Redes Sociales</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
             <button class="mobile-menu-btn" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
@@ -420,6 +432,39 @@ LA INFORMACIÓN</h4>
                     </div>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Redes Sociales Section -->
+    <section id="redes" class="section reveal">
+        <div class="container">
+            <h2 class="section-title text-center">Redes Sociales<span class="highlight">.</span></h2>
+            <p class="text-center" style="color: var(--text-secondary); max-width: 650px; margin: 15px auto 0;">
+                Uso la IA para crear y automatizar, y te enseño a hacerlo sin bajar la guardia: ciberseguridad práctica, automatización e imágenes y vídeos creados con IA. Publico vídeos cortos varias veces por semana.
+            </p>
+            <div class="social-grid">
+                <div class="glass-card social-card">
+                    <div class="social-head"><i class="fab fa-instagram"></i><div><h3>Instagram</h3><span class="handle">@jdperez74</span></div></div>
+                    <p>Vídeos cortos de ciberseguridad práctica, IA y automatización, con historias para participar.</p>
+                    <a href="https://www.instagram.com/jdperez74/" target="_blank" rel="noopener" class="btn btn-outline">Ver publicaciones</a>
+                </div>
+                <div class="glass-card social-card">
+                    <div class="social-head"><i class="fab fa-threads"></i><div><h3>Threads</h3><span class="handle">@jdperez74</span></div></div>
+                    <p>Los mismos temas en formato breve y conversación: agentes de IA, límites y seguridad.</p>
+                    <a href="https://www.threads.com/@jdperez74" target="_blank" rel="noopener" class="btn btn-outline">Ver publicaciones</a>
+                </div>
+                <div class="glass-card social-card">
+                    <div class="social-head"><i class="fab fa-facebook"></i><div><h3>Facebook</h3><span class="handle">David Pérez - Ciberseguridad e IA</span></div></div>
+                    <p>Página con los vídeos y publicaciones completas, en español e inglés.</p>
+                    <a href="https://www.facebook.com/profile.php?id=61581046571678" target="_blank" rel="noopener" class="btn btn-outline">Ver publicaciones</a>
+                </div>
+                <div class="glass-card social-card">
+                    <div class="social-head"><i class="fab fa-tiktok"></i><div><h3>TikTok</h3><span class="handle">@fiestuki25</span></div></div>
+                    <p>Vídeos verticales de ciberseguridad, automatización e IA creativa.</p>
+                    <a href="https://www.tiktok.com/@fiestuki25" target="_blank" rel="noopener" class="btn btn-outline">Ver publicaciones</a>
+                </div>
             </div>
         </div>
     </section>
